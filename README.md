@@ -1,6 +1,6 @@
 # Car & Trip Management System
 
-This presents a Java Swing application demonstrating One-to-Many relationships which manages car entities and their associated trip entities, showing the relationship between them.
+This presents a Java Swing application showcasing OODBMSs skills through demonstration of One-to-Many relationships using ObjectDB database which manages car entities and their associated trip entities, showing the relationship between them. Objective is to use Java GUI to insert, modify, retrieve and delete objects from an ObjectDB database. Implements Java classes and makes them persistent by storing them in a ObjectDB database as well as executes queries on the ObjectDB database.
 
 ## Overview
 
@@ -13,6 +13,7 @@ This presents a Java Swing application demonstrating One-to-Many relationships w
 1. **Create/Store**: Save car names and associated trips
 2. **Read**: Search car by name and display all associated trips
 3. **Delete**: Delete car and all associated trips by car name
+4. **Update**: update any of the car details of an existing car contained in the database
 
 ##  How to Run
 
@@ -42,8 +43,12 @@ find . -name "*.class" -exec rm {} \;
 
 ### Car Management
 - **Save Car**: Enter car name, registration, make, model, year, and top speed
-- **Search Car**: Find car by name and display all associated trips
+- **Search Car**: Find car by name and display all associated trips through a search button
 - **Delete Car**: Remove car and ALL associated trips (cascading delete)
+- **Update Car**: Modify car details including registration, make, model, year, and top speed
+- **Calculate Average Speed**: Compute and display average speed of all trips for a selected car
+- **Proper Error Handling** : Alerts for duplicate entries, non-existent cars, and invalid inputs
+- **Main Class**: Contains the main method to launch the application GUI and wil implement all the methods necessary to perform the CRUD operations.
 
 ### Trip Management
 - **Save Trip**: Associate trips with existing cars using car name
