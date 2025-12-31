@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://java.sun.com/xml/ns/persistence"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
+             http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd" version="2.0">
+
+    <persistence-unit name="CarDB">
+        <provider>com.objectdb.jpa.Provider</provider>
+        <class>Car</class>
+        <class>Trip</class>
+        <properties>
+            <property name="javax.persistence.jdbc.url" value="objectdb:car_database.odb"/>
+            <property name="javax.persistence.schema-generation.database.action" value="create"/>
+            <property name="objectdb.temp.path" value="./temp"/>
+            <property name="objectdb.log.level" value="WARNING"/>
+            <property name="objectdb.connection.initial-pool-size" value="2"/>
+            <property name="objectdb.connection.max-pool-size" value="10"/>
+            <property name="javax.persistence.jdbc.user" value="admin"/>
+            <property name="javax.persistence.jdbc.password" value="admin"/>
+        </properties>
+    </persistence-unit>
+</persistence>
